@@ -1,4 +1,4 @@
-# this is the introduction page of the project.
+# Here we will learning and going to start our AI Journey.
 
 # AI-Engineer-Journey
 
