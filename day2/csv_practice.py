@@ -1,3 +1,4 @@
+# json.load/dumps , csv reader/DictReader
 import csv
 
 total_revenue = 0
