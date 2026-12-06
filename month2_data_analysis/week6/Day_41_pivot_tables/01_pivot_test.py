@@ -7,6 +7,7 @@ sales = pd.DataFrame({
 })
 
 print(sales)
+print(sales.shape)
 
 result = sales.pivot_table(
     values="Revenue",

@@ -40,3 +40,4 @@ print(combine_table.pivot_table(
     aggfunc=["sum", "mean", "max"]
 ))
 
+ 
