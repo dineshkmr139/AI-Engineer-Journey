@@ -18,3 +18,6 @@ print("\n City Equal Condition with Delhi \n")
 print(df[df["City"] == "Delhi"])
 print("\n City Not Equal Condition with Delhi \n")
 print(df[df["City"] != "Delhi"])
+print("\n multiple condition \n")
+
+print(df[ (df["City"] == "Mumbai") | (df["Bill"] > 1000) ][["Customer","Bill"]])
