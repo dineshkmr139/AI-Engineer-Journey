@@ -1,0 +1,35 @@
+{
+  "account_id": 1001,
+  "products": [
+    {
+      "product_id": 101,
+      "product_name": "Broadband",
+      "status": "ACTIVE",
+      "offers": [
+        {
+          "offer_id": 501,
+          "offer_name": "Speed Boost",
+          "status": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "product_id": 102,
+      "product_name": "TV",
+      "status": "ACTIVE",
+      "offers": [
+        {
+          "offer_id": 502,
+          "offer_name": "Sports Pack",
+          "status": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "product_id": 103,
+      "product_name": "Mobile",
+      "status": "INACTIVE",
+      "offers": []
+    }
+  ]
+}
