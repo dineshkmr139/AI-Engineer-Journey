@@ -7,9 +7,11 @@ class User(BaseModel):
     id: int
     name: str
     email: str
-    phone: int
+    phone: str
 # Read URL from environment variable
 url = os.getenv("API_URL")
+
+print(url)
 
 try:
     response = httpx.get(url, timeout=10)
